@@ -12,7 +12,7 @@ Schema
 | session_token   | string    | not null              |
 | created_at      | datetime  | not null              |
 | upodated_at     | datetime  | not null              |
-| profile_pic     | string    |                       |
+| profile_pic     | string    | not null                    |
 
 ## stories_table 
 
