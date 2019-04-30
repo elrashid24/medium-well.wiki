@@ -1,5 +1,5 @@
 # Medium-Well
 ## Welcome to a well-done version of Medium!
 
-### **[Schema](https://github.com/elrashid24/medium-well/wiki/Schema)**
-### [Sample State](https://github.com/elrashid24/medium-well/wiki/Sample-State)
+### ***[Schema](https://github.com/elrashid24/medium-well/wiki/Schema)**
+### ***[Sample State](https://github.com/elrashid24/medium-well/wiki/Sample-State)**
