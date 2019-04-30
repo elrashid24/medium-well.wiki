@@ -20,7 +20,7 @@
 | `title`           | string    | not null, indexed         |
 | `body`            | string    | not null, indexed         |
 | `story_pic`       | string    | null optional       |      
-| `publish_date`    | datetime  | not null                  |
+| `publish_date`    | string  | not null                  |
 | `created_at`      | datetime  | not null                  |
 | `updated_at`      | datetime  | not null                  |
 
@@ -31,7 +31,7 @@
 | `author_id`         | integer   | not null, indexed, foreign|
 | `story_id`        | integer   | not null, indexed, foreign|
 | `body`            | string    | not null, indexed         |      
-| `publish_date`    | datetime  | not null                  |
+| `publish_date`    | string  | not null                  |
 | `created_at`      | datetime  | not null                  |
 | `updated_at`      | datetime  | not null                  |
 
