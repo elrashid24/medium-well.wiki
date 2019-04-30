@@ -16,7 +16,7 @@
 | column name       | data type | details                   |
 |:------------------|:---------:|:--------------------------|
 | `id`              | integer   | not null, primary key     |
-| `user_id`         | integer   | not null, indexed, foreign|
+| `author_id`         | integer   | not null, indexed, foreign|
 | `title`           | string    | not null, indexed         |
 | `body`            | string    | not null, indexed         |
 | `story_pic`       | string    | null optional       |      
@@ -28,7 +28,7 @@
 | column name       | data type | details                   |
 |:------------------|:---------:|:--------------------------|
 | `id`              | integer   | not null, primary key     |
-| `user_id`         | integer   | not null, indexed, foreign|
+| `author_id`         | integer   | not null, indexed, foreign|
 | `story_id`        | integer   | not null, indexed, foreign|
 | `title`           | string    | not null, indexed         |
 | `body`            | string    | not null, indexed         |      
@@ -49,7 +49,7 @@
 | column name       | data type | details                   |
 |:------------------|:---------:|:--------------------------|
 | `id`              | integer   | not null, primary key     |
-| `user_id`         | integer   | not null, indexed, foreign|
+| `clapper_id`         | integer   | not null, indexed, foreign|
 | `story_id`        | integer   | not null, indexed, foreign|
 | `created_at`      | datetime  | not null                  |
 | `updated_at`      | datetime  | not null                  |
