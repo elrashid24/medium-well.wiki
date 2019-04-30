@@ -30,7 +30,6 @@
 | `id`              | integer   | not null, primary key     |
 | `author_id`         | integer   | not null, indexed, foreign|
 | `story_id`        | integer   | not null, indexed, foreign|
-| `title`           | string    | not null, indexed         |
 | `body`            | string    | not null, indexed         |      
 | `publish_date`    | datetime  | not null                  |
 | `created_at`      | datetime  | not null                  |
