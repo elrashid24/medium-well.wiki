@@ -1,1 +1,0 @@
-# Welcome to a well-done version of Medium!
