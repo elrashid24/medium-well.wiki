@@ -55,22 +55,22 @@
     users: {
       11: {
         id: 11,
-        firstname: "Hank",
-        lastname: "Hill",
+         firstName: "Hank",
+        lastName: "Hill",
         email: "HankHill@gmail.com",
         profilePic: "https://vignette.wikia.nocookie.net/youtubepoop/images/d/d9/Hank_Hill.jpg/revision/latest?cb=20100515015508"
       },
       6: {
         id: 6,
-        firstname: "Cotton",
-        lastname: "Hill",
+        firstName: "Cotton",
+        lastName: "Hill",
         email: "ww2Hero@yahoo.com",
         profilePic: "https://statici.behindthevoiceactors.com/behindthevoiceactors/_img/chars/cotton-hill-king-of-the-hill-74.7.jpg"
       }
       5: {
         id: 5,
-        firstname: "Bobby",
-        lastname: "Hill",
+        firstName: "Bobby",
+        lastName: "Hill",
         email: "BobbyThrill@hotmail.com",
         profilePic: "https://statici.behindthevoiceactors.com/behindthevoiceactors/_img/chars/cotton-hill-king-of-the-hill-74.7.jpg"
       }
